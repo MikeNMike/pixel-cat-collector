@@ -40,7 +40,7 @@ You only need:
 
 That is it.
 
-## 4. Project setup
+## 4. Let's get started, shall we? :)
 
 Create a folder called `pixel-cat-collector`. Inside it, create these three
 files:
