@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Cat Collector</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Cozy browser game</p>
+        <h1>Pixel Cat Collector</h1>
+        <p>
+          Search the tiny cat room, discover pixel cats, and build a cozy
+          collection one friend at a time.
+        </p>
+      </header>
+
+      <section class="cat-room" aria-labelledby="room-title">
+        <div>
+          <p class="window">☾</p>
+          <h2 id="room-title">Cozy Cat Room</h2>
+          <p>
+            The room is quiet for now. Click the button below to check the
+            cushions, shelves, and sunny spots for a new cat.
+          </p>
+          <button id="find-cat-button" type="button">Find a Cat</button>
+        </div>
+
+        <div class="room-preview" aria-label="A simple pixel cat room">
+          <div class="shelf"></div>
+          <div class="cat-face">ฅ^•ﻌ•^ฅ</div>
+          <div class="rug"></div>
+          <div
+            id="favorite-cat-display"
+            class="favorite-cat-display"
+            aria-live="polite"
+          >
+            <p class="favorite-label">Favorite Cat</p>
+            <p>No favorite cat picked yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="discovered-cat" aria-labelledby="discovered-title">
+        <h2 id="discovered-title">Discovered Cat</h2>
+        <div id="discovered-cat-display" class="empty-card" aria-live="polite">
+          No cats discovered yet.
+        </div>
+      </section>
+
+      <section class="collection" aria-labelledby="collection-title">
+        <h2 id="collection-title">Your Collection</h2>
+        <div id="cat-collection" class="collection-grid">
+          <p class="empty-message">Your cat collection will appear here.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
